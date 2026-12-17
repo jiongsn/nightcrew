@@ -85,6 +85,17 @@ if (args[0] === "report") {
       dependencies: store.result(`cycle-${last}:dependencies`) ?? [],
     }),
   );
+} else if (args[0] === "omega") {
+  // Same shift, run as Omega agent processes in a governed society
+  // (src/omega-crew.js). --once does a single cycle for demos.
+  const { runOmegaShift } = await import("./omega-crew.js");
+  if (args.includes("--once")) {
+    await runOmegaShift({ cycles: 1 });
+  } else {
+    const cycles = Number(process.env.NIGHTCREW_CYCLES ?? 13);
+    const intervalMs = Number(process.env.NIGHTCREW_INTERVAL_MS ?? 30 * 60 * 1000);
+    await runOmegaShift({ cycles, intervalMs });
+  }
 } else if (args.includes("--once")) {
   await runShift({ cycles: 1 });
 } else {

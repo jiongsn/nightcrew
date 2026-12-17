@@ -1,0 +1,36 @@
+# Omega smoke run, 2026-12-17 (isolated copy, 3 cycles x 5s)
+# Boot 1: NIGHTCREW_CYCLES=3 NIGHTCREW_INTERVAL_MS=5000 node src/cli.js omega, SIGKILLed at 8s mid-shift (pull-the-plug).
+# Boot 2: same command restarted; finished cycles skipped from checkpoint, cycle 3 ran, morning report written.
+
+[2026-12-17T11:02:29.161Z] NightCrew clocking in on Omega (harness root /tmp/nightcrew-smoke/.nightcrew/omega, roster: issue-triage, dependency-watch).
+[2026-12-17T11:02:29.165Z] Cycle 1: issue-triage assigned nightcrew-work-1, starting.
+[agent issue-triage agent_process_33c540b8-4b61-4b05-a9ab-e2690ae258a3] triaged 6 issue(s), 1 high priority {"cycle":1,"workItemId":"nightcrew-work-1"}
+[2026-12-17T11:02:29.424Z] Cycle 1: issue-triage triaged 6 issue(s), 1 high priority (artifact sha256-ed8a9d0738d1..., checkpointed).
+[2026-12-17T11:02:29.427Z] Cycle 1: dependency-watch assigned nightcrew-work-2, starting.
+[agent dependency-watch agent_process_00fd0878-48a3-4f76-acf3-406fbfcefa99] checked 4 package(s), 1 waiting for a human {"cycle":1,"workItemId":"nightcrew-work-2"}
+[2026-12-17T11:02:29.439Z] Cycle 1: dependency-watch checked 4 package(s), 1 waiting for a human (artifact sha256-d429b7afc782..., checkpointed).
+[2026-12-17T11:02:29.441Z] Cycle 1: hand-off recorded on the society ledger.
+[2026-12-17T11:02:29.441Z] Cycle 1: heartbeat ok, next cycle in 5000ms.
+[2026-12-17T11:02:34.450Z] Cycle 2: issue-triage assigned nightcrew-work-3, starting.
+[agent issue-triage agent_process_399efd34-b61e-4f64-804c-25b970ff9220] triaged 6 issue(s), 1 high priority {"cycle":2,"workItemId":"nightcrew-work-3"}
+[2026-12-17T11:02:34.460Z] Cycle 2: issue-triage triaged 6 issue(s), 1 high priority (artifact sha256-ed8a9d0738d1..., checkpointed).
+[2026-12-17T11:02:34.463Z] Cycle 2: dependency-watch assigned nightcrew-work-4, starting.
+[agent dependency-watch agent_process_02c99309-cf9b-48c1-a1ec-7e1eda61e219] checked 4 package(s), 1 waiting for a human {"cycle":2,"workItemId":"nightcrew-work-4"}
+[2026-12-17T11:02:34.471Z] Cycle 2: dependency-watch checked 4 package(s), 1 waiting for a human (artifact sha256-d429b7afc782..., checkpointed).
+[2026-12-17T11:02:34.472Z] Cycle 2: hand-off recorded on the society ledger.
+[2026-12-17T11:02:34.473Z] Cycle 2: heartbeat ok, next cycle in 5000ms.
+/bin/bash: line 1:  5190 Killed                  NIGHTCREW_CYCLES=3 NIGHTCREW_INTERVAL_MS=5000 timeout -s KILL 8 node src/cli.js omega
+[smoke] process SIGKILLed mid-shift (pull-the-plug), restarting same command
+[2026-12-17T11:02:36.821Z] NightCrew clocking in on Omega (harness root /tmp/nightcrew-smoke/.nightcrew/omega, roster: issue-triage, dependency-watch).
+[2026-12-17T11:02:36.822Z] Cycle 1: issue-triage already done before restart, skipping (checkpoint).
+[2026-12-17T11:02:36.823Z] Cycle 1: dependency-watch already done before restart, skipping (checkpoint).
+[2026-12-17T11:02:36.823Z] Cycle 2: issue-triage already done before restart, skipping (checkpoint).
+[2026-12-17T11:02:36.823Z] Cycle 2: dependency-watch already done before restart, skipping (checkpoint).
+[2026-12-17T11:02:36.830Z] Cycle 3: issue-triage assigned nightcrew-work-5, starting.
+[agent issue-triage agent_process_d9abf47a-443c-447a-b336-4410e9979c87] triaged 6 issue(s), 1 high priority {"cycle":3,"workItemId":"nightcrew-work-5"}
+[2026-12-17T11:02:37.083Z] Cycle 3: issue-triage triaged 6 issue(s), 1 high priority (artifact sha256-ed8a9d0738d1..., checkpointed).
+[2026-12-17T11:02:37.085Z] Cycle 3: dependency-watch assigned nightcrew-work-6, starting.
+[agent dependency-watch agent_process_cf8546dd-7112-476f-9e48-29b0af625ba1] checked 4 package(s), 1 waiting for a human {"cycle":3,"workItemId":"nightcrew-work-6"}
+[2026-12-17T11:02:37.097Z] Cycle 3: dependency-watch checked 4 package(s), 1 waiting for a human (artifact sha256-d429b7afc782..., checkpointed).
+[2026-12-17T11:02:37.099Z] Cycle 3: hand-off recorded on the society ledger.
+[2026-12-17T11:02:37.101Z] Morning report written to runs/morning-report.md (society ledger: 25 events). Clocking out.
