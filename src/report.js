@@ -10,7 +10,10 @@ export function morningReport({ triage = [], dependencies = [], failures = [] })
   const high = triage.filter((d) => d.priority === "high");
   const duplicates = triage.filter((d) => d.duplicateOf !== null);
   lines.push("## Issue triage");
-  lines.push(`- Triaged ${triage.length} issue(s); ${duplicates.length} look like duplicates.`);
+  const duplicateSummary = duplicates.length === 1
+    ? "1 looks like a duplicate"
+    : `${duplicates.length} look like duplicates`;
+  lines.push(`- Triaged ${triage.length} issue(s); ${duplicateSummary}.`);
   if (high.length > 0) {
     lines.push(
       `- Needs your eyes first: ${high.map((d) => `#${d.issueId}`).join(", ")} (security).`,
