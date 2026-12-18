@@ -67,7 +67,7 @@ for recordings. The timestamped run log lands in `runs/night-shift.log`.
 - [x] Omega wiring (`@future-agi/omega-sdk`): two agent processes in a governed society, kill-and-resume smoke run recorded in `runs/omega-smoke.log`
 - [ ] Tirion build session recorded for the demo video
 - [x] SonarQube Cloud connected with Automatic Analysis on (project `jiongsn_nightcrew`; first analysis: 0 issues)
-- [ ] 6-hour unattended Omega run in progress
+- [x] 6-hour unattended Omega run completed: 14 cycles, 2026-12-17 19:03 – 2026-12-18 01:17 (CST), full log in `runs/omega-night-shift.log`, morning report in `runs/morning-report.md` (survived restarts via checkpoint resume, see the skip records in the log)
 - [ ] 3-minute demo video + feedback form + submission
 
 ## License
